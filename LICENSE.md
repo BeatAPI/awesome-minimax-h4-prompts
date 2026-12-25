@@ -1,0 +1,1 @@
+BeatAPI editorial notes and metadata are licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Source posts, prompt text, images and videos retain their respective rights. No third-party rights are granted.
