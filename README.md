@@ -1,10 +1,10 @@
 # MiniMax H4 Prompts · H3 migration gallery
 
-[MiniMax H4 API preview](https://beatapi.io/minimax-h4-api) · [Prompt gallery](#gallery) · [Copy a prompt](#prompt-index) · [H4 watch](#h4-watch)
+[MiniMax H4 API status](https://beatapi.io/minimax-h4-api) · [H3 prompt gallery](https://beatapi.io/minimax-h3-prompts) · [H3 API docs](https://beatapi.io/docs/api-reference/video-api/minimax-h3) · [Copy a prompt](#prompt-index) · [H4 watch](#h4-watch)
 
 ![MiniMax H4 preview with six MiniMax H3 reference frames](assets/cover.webp)
 
-Watch fog spill out from under a duvet or a scoop lift a tiny moon. All 12 clips and prompt records below come from **MiniMax H3**. H4 is in preview. We have no verified H4 outputs here.
+Watch fog spill out from under a duvet or a scoop lift a tiny moon. All 12 examples are from **MiniMax H3**. The [H4 watchlist](https://beatapi.io/blog/what-is-minimax-h4) tracks the possible next release. No H4 output is shown here.
 
 ## Gallery
 
@@ -209,6 +209,6 @@ These posts document community questions. They do not establish a release date, 
 
 ## Reproduce a baseline
 
-[Python and Node.js](https://github.com/BeatAPI/minimax-h4-api) · [MCP](https://github.com/BeatAPI/minimax-h4-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-minimax-h4) · [ComfyUI](https://github.com/BeatAPI/minimax-h4-comfyui) · [Documentation](https://beatapi.io/docs)
+[Python and Node.js](https://github.com/BeatAPI/minimax-h4-api) · [MCP](https://github.com/BeatAPI/minimax-h4-mcp) · [n8n](https://github.com/BeatAPI/n8n-nodes-minimax-h4) · [ComfyUI](https://github.com/BeatAPI/minimax-h4-comfyui) · [Run an H3 shot](https://beatapi.io/minimax-h3-api) · [Documentation](https://beatapi.io/docs)
 
 Check [MiniMax H4 availability](https://beatapi.io/minimax-h4-api) before attempting a migration. Use the [H3 gallery source](https://github.com/BeatAPI/awesome-minimax-h3-prompts) for the original archived records. Creator posts, prompts and media remain with their respective authors. Check permissions before reuse.
